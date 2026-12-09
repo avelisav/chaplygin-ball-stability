@@ -68,18 +68,37 @@ All three cases use $J=\mathrm{diag}(3,2,1)$, $mR^2=1$ and $g=0.3$. The gyrostat
 
 ![General gyrostat, g=0.3](figures/gyrostat_g03.webp)
 
-These illustrate the general gyrostat case for different parameter sets, not an isolated single-parameter comparison. The plotting notebooks use $J=\mathrm{diag}(3,6.5,10)$ in code component order, $K=(0.8,0.7,0.5)$ and $mR^2=2$ or $5$, respectively. The reversed inertia tuple in the original defense slides is a typographical error confirmed by the author. The ordering in these examples differs from the descending inertia convention used in the analytical derivation. The original figures use selected plotting intervals and coordinate clipping; see [plotting notes](PLOTTING_NOTES.md).
+These illustrate the general gyrostat case for different parameter sets, not an isolated single-parameter comparison. The plotting notebooks use $J=\mathrm{diag}(3,6.5,10)$ in code component order, $K=(0.8,0.7,0.5)$ and $mR^2=2$ or $5$, respectively. The reversed inertia tuple in my original thesis captions (Figures 6.1–6.2) and defense slides (18–19) is a typographical error. The ordering in these examples differs from the descending inertia convention used in the analytical derivation. The original figures use selected plotting intervals and coordinate clipping; see [plotting notes](PLOTTING_NOTES.md).
 
 ## Personal contribution and research relevance
 
 My work combined analytical derivations, constrained perturbation analysis, symbolic calculations and Python-based visualization, under the supervision of Ivan Ovsyannikov. It developed my interest in the mathematical structure of physical systems, stability and computational methods. These foundations motivate my current interest in physics-informed scientific machine learning and inverse problems; the thesis itself did not employ machine learning.
+
+## Notation and selected analytical results
+
+Here $\omega$ denotes the angular velocity, $\gamma$ the unit upward normal in body coordinates, $v$ the centre-of-mass velocity, $m$ the mass and $R$ the radius. The values of the energy $H$, squared contact-point momentum $N$ and momentum projection $G$ are denoted by $h,n,g$, respectively. The third principal inertia $C$ appears as the code symbol G, distinct from the conserved projection.
+
+For the non-gyrostat reference system, I obtained the following energy branches (thesis Eq. 6.6):
+
+$h_i(n)=\frac{n+mR^2g^2/J_i}{2(J_i+mR^2)},\qquad n\geq g^2.$
+
+For the gyrostat extension, I used the stationary relation $J\omega+K=\lambda\omega$ to express the regular critical branches parametrically, excluding singular denominators and treating exceptional cases separately. These expressions and their derivations are given in Chapters 5–6 of my thesis.
 
 ## Supporting materials
 
 - [Computational repository documentation](README.md)
 - [Symbolic notebooks](notebooks/mathematica/)
 - [Python visualization notebooks](notebooks/python/)
-- Thesis PDF and defense slides: add public links after permission is confirmed.
+- [Thesis PDF and defense slides (Google Drive)](https://drive.google.com/drive/folders/1us99HxnsIO1YNmA9EvneG2-BPNt3TWuD?usp=sharing).
 
 
-The author confirms that the coordinate thresholds originate from analytically derived restrictions on the admissible energy–momentum values, including $n\geq g^2$, rather than purely aesthetic choices. Coordinate-wise clipping is the original visualization convention used to represent those bounds; it is not generally equivalent to a branch-specific domain mask. Exact agreement of clipped segments with the analytical bifurcation set has not been independently verified.
+I chose coordinate thresholds from analytically derived restrictions on the admissible energy–momentum values, including $n\geq g^2$, rather than purely aesthetic considerations. Coordinate-wise clipping is the original visualization convention used to represent those bounds; it is not generally equivalent to a branch-specific domain mask. I have not established exact agreement of every clipped segment with the analytical bifurcation set.
+
+
+## Supervisor feedback
+
+> Her work demonstrated a strong ability to move confidently between mathematical analysis, geometrical insight, and physical intuition.
+
+— Ivan Ovsyannikov, my thesis supervisor, recommendation dated 29 May 2026.
+
+*I will obtain permission to publish this excerpt from my private academic recommendation before making the repository public.*
