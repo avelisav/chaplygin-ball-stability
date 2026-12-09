@@ -232,7 +232,7 @@ together with the segment $\tau$ on the constraint line $n=g^2$ (Eq. 6.6).
 
 ![Bifurcation diagram without gyrostat](figures/baseline.webp)
 
-*Figure 6.3. Reference configuration: $J=\mathrm{diag}(3,2,1)$, $mR^2=1$, $g=0.3$. The lowest principal-axis ray corresponds to the maximal-inertia rotation.*
+*Figure 6.3. Reference configuration:* $J=\mathrm{diag}(3,2,1)$, $mR^2=1$, $g=0.3$. *The lowest principal-axis ray corresponds to the maximal-inertia rotation.*
 
 ### General gyrostat model
 
@@ -254,11 +254,11 @@ These expressions describe the regular branches away from singular denominators,
 
 ![General gyrostat at g=0](figures/gyrostat_g0.webp)
 
-*Figure 6.1. General gyrostat: $J=\mathrm{diag}(3,6.5,10)$, $\mathbf K=(0.8,0.7,0.5)$, $mR^2=2$, $g=0$.*
+*Figure 6.1. General gyrostat:* $J=\mathrm{diag}(3,6.5,10)$, $\mathbf K=(0.8,0.7,0.5)$, $mR^2=2$, $g=0$.
 
 ![General gyrostat at g=0.3](figures/gyrostat_g03.webp)
 
-*Figure 6.2. General gyrostat: same numerical inertia tuple and gyrostatic momentum, $mR^2=5$, $g=0.3$.*
+*Figure 6.2. General gyrostat: same numerical inertia tuple and gyrostatic momentum,* $mR^2=5$, $g=0.3$.
 
 Both $g$ and $mR^2$ differ between these examples; they are not an isolated single-parameter comparison. The inertia tuple printed in the original thesis captions and defense slides is reversed relative to the code; see the [technical notes](PLOTTING_NOTES.md) for the correction and original legend convention.
 
@@ -266,13 +266,13 @@ Both $g$ and $mR^2$ differ between these examples; they are not an isolated sing
 
 ![Intermediate-axis gyrostat](figures/intermediate_axis.webp)
 
-*Figure 6.4. $J=\mathrm{diag}(3,2,1)$, $mR^2=1$, $g=0.3$, $\mathbf K=(0,1,0)$.*
+*Figure 6.4.* $J=\mathrm{diag}(3,2,1)$, $mR^2=1$, $g=0.3$, $\mathbf K=(0,1,0)$.
 
 ### Gyrostatic momentum along the minimum inertia axis
 
 ![Minimum-axis gyrostat](figures/minimum_axis.webp)
 
-*Figure 6.5. $J=\mathrm{diag}(3,2,1)$, $mR^2=1$, $g=0.3$, $\mathbf K=(0,0,1)$.*
+*Figure 6.5.* $J=\mathrm{diag}(3,2,1)$, $mR^2=1$, $g=0.3$, $\mathbf K=(0,0,1)$.
 
 By comparing Figures 6.3–6.5, we examine how the critical-curve structure changes when gyrostatic momentum is aligned with the intermediate or minimal inertia axis. The branch intersections and splitting motivate a qualitative interpretation in terms of possible pitchfork and other bifurcations. These diagrams do not by themselves establish the stability of all gyrostat critical trajectories. The original plots use different axis ranges, which should be taken into account in visual comparisons.
 
@@ -372,8 +372,12 @@ The full bibliography is provided in the [thesis](documents/Thesis.pdf).
 
 ## Supervisor feedback
 
-> Her work demonstrated a strong ability to move confidently between mathematical analysis, geometrical insight, and physical intuition.
+> Anastasiia’s thesis addressed a challenging topic, especially for an undergraduate student, and was in fact a continuation of my own research. The project required careful formulation of a complex mechanical problem, rigorous mathematical reasoning, and the ability to connect formal results with their physical meaning. What impressed me most was that Anastasiia never approached the thesis as a purely technical or formal exercise. She was motivated not only to derive stability conditions, but also to understand and interpret them. She clearly grasped that a critical parameter value is not merely an algebraic result, but a point at which the qualitative behavior of the mechanical system changes. Her work demonstrated a strong ability to move confidently between mathematical analysis, geometrical insight, and physical intuition.
+> 
+> Throughout the thesis process, Anastasiia distinguished herself by her independence, persistence, and seriousness of purpose. She was required to go well beyond the boundaries of standard coursework, and she met this challenge with patience and discipline. In our discussions, she consistently identified the aspects of the problem that required deeper investigation and approached them thoughtfully and carefully. She showed both close attention to detail and a broader understanding of the structure of mechanical systems.
+> 
+> I was also particularly impressed by Anastasiia’s appreciation of the role of computation in mechanics. She understood that computational methods are not merely tools for obtaining numerical results, but are equally important for testing, visualizing, and interpreting analytical models. This perspective, in my view, is especially valuable for advanced study in computational mechanics and suggests that she is well prepared to grow in this field.
+> 
+> Her work was recognized with the Dean’s Prize Award, an honor that was fully deserved. Anastasiia chose a difficult topic, pursued it with determination, and demonstrated a level of engagement and intellectual commitment well beyond what is normally expected at the Bachelor level.
 
 — Ivan Ovsyannikov, thesis supervisor, academic recommendation dated 29 May 2026.
-
-*Excerpt retained for private review; permission to publish the quotation should be obtained before the repository is made public.*
