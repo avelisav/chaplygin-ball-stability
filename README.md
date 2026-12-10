@@ -369,15 +369,3 @@ Selected references:
 - Y. A. Kuznetsov, *Elements of Applied Bifurcation Theory*, Springer, 2004.
 
 The full bibliography is provided in the [thesis](documents/Thesis.pdf).
-
-## Supervisor feedback
-
-> Anastasiia’s thesis addressed a challenging topic, especially for an undergraduate student, and was in fact a continuation of my own research. The project required careful formulation of a complex mechanical problem, rigorous mathematical reasoning, and the ability to connect formal results with their physical meaning. What impressed me most was that Anastasiia never approached the thesis as a purely technical or formal exercise. She was motivated not only to derive stability conditions, but also to understand and interpret them. She clearly grasped that a critical parameter value is not merely an algebraic result, but a point at which the qualitative behavior of the mechanical system changes. Her work demonstrated a strong ability to move confidently between mathematical analysis, geometrical insight, and physical intuition.
-> 
-> Throughout the thesis process, Anastasiia distinguished herself by her independence, persistence, and seriousness of purpose. She was required to go well beyond the boundaries of standard coursework, and she met this challenge with patience and discipline. In our discussions, she consistently identified the aspects of the problem that required deeper investigation and approached them thoughtfully and carefully. She showed both close attention to detail and a broader understanding of the structure of mechanical systems.
-> 
-> I was also particularly impressed by Anastasiia’s appreciation of the role of computation in mechanics. She understood that computational methods are not merely tools for obtaining numerical results, but are equally important for testing, visualizing, and interpreting analytical models. This perspective, in my view, is especially valuable for advanced study in computational mechanics and suggests that she is well prepared to grow in this field.
-> 
-> Her work was recognized with the Dean’s Prize Award, an honor that was fully deserved. Anastasiia chose a difficult topic, pursued it with determination, and demonstrated a level of engagement and intellectual commitment well beyond what is normally expected at the Bachelor level.
-
-— Ivan Ovsyannikov, thesis supervisor, academic recommendation dated 29 May 2026.
